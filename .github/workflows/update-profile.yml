@@ -1,0 +1,26 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "0 16 * * *" # 00:00 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Commits go through the GitHub API, so they are signed by GitHub and show as Verified.
+      - name: Refresh stats card and activity graph
+        run: python3 scripts/update_profile.py --commit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
