@@ -1,9 +1,9 @@
 #!/bin/bash
-# 本地预览：用 GitHub 的 Markdown 接口渲染 README，生成浅色 / 深色两个预览页到 .preview/（已在 .git/info/exclude 里忽略）
+# 本地预览：用 GitHub 的 Markdown 接口按仓库文件的方式（mode=markdown）渲染 README，生成浅色 / 深色两个预览页到 .preview/（已在 .git/info/exclude 里忽略）
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p .preview
-gh api markdown -f mode=gfm -f context=1orz/1orz -F text=@README.md > .preview/body.html
+gh api markdown -f mode=markdown -f context=1orz/1orz -F text=@README.md > .preview/body.html
 python3 -I - <<'PY'
 import re
 body = open('.preview/body.html', encoding='utf-8').read()

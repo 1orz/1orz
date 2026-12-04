@@ -10,7 +10,8 @@
 
 <a href="#orz-title"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/overview-dark.svg"><img src="./img/overview-light.svg" alt="GitHub stats" align="right" /></picture></a>
 
-- :office: &nbsp;目前在 **Orbit** 担任开发工程师 · *Software Engineer at **Orbit***
+- :office: &nbsp;目前在 **[Orbit Financial Technology Ltd][orbit]** 担任开发工程师 · *Software Engineer at **[Orbit Financial Technology Ltd][orbit]***
+- :hammer_and_wrench: &nbsp;日常做 **平台工程** 与 **AI 应用后端** · *Day to day: **platform engineering** and **AI application backends***
 - :seedling: &nbsp;最近在折腾 **蜂窝模组**、**Android 系统层**和**嵌入式** · *Tinkering with cellular modems, Android internals & embedded*
 - :speech_balloon: &nbsp;喜欢聊 **K8s**、**云原生**和 **AI Agent** · *I like to talk about **K8s**, cloud native & AI agents*
 - :book: &nbsp;折腾笔记都在我的 **[博客][blog]** · *Notes on my **[blog]***
@@ -19,6 +20,26 @@
 - :robot: &nbsp;有了 AI，基本啥都能干 · *With AI, I can build almost anything*
 
 <br clear="right">
+
+<h2 align="left" id="orz-work">我在做什么 · What I Do</h2>
+
+> 工作和业余时间里主要打交道的几类技术。<br>*The kinds of systems I spend most of my time on, at work and after hours.*
+
+- :cloud: &nbsp;**平台工程 · Platform engineering**<br>
+  在 AWS 上用 EKS 运行 Kubernetes，Karpenter 管节点、KEDA 按队列和业务指标扩缩容；Jenkins / GitHub Actions 发布流水线与按分支的预览环境；Prometheus、Grafana、Alertmanager 监控告警；Terraform 管理基础设施与数据库权限。<br>
+  *Kubernetes on AWS EKS with Karpenter and KEDA autoscaling, CI/CD with Jenkins and GitHub Actions plus per-branch preview environments, Prometheus / Grafana / Alertmanager for alerting, Terraform for infrastructure and database access.*
+- :closed_lock_with_key: &nbsp;**身份认证 · Identity**<br>
+  基于 Keycloak 的统一登录：OIDC 授权码 + PKCE、BFF 模式（令牌只留在服务端会话）、老用户平滑迁移，以及服务间调用的令牌治理。<br>
+  *Single sign-on with Keycloak: OIDC authorization code + PKCE, the BFF pattern with tokens kept server-side, seamless migration of existing users, and service-to-service tokens.*
+- :gear: &nbsp;**后端与数据 · Backend & data**<br>
+  Python（FastAPI、Django、Celery）与 Go 服务；数据采集、文档解析与检索流水线：Elasticsearch、Kafka、PostgreSQL、MongoDB、Redis，以及按需伸缩的 GPU 解析队列。<br>
+  *Services in Python (FastAPI, Django, Celery) and Go; data collection, document parsing and search pipelines on Elasticsearch, Kafka, PostgreSQL, MongoDB and Redis, with GPU parsing queues that scale on demand.*
+- :robot: &nbsp;**AI 应用 · AI applications**<br>
+  基于 Claude Agent SDK 的智能体后端、MCP 工具服务、BM25 与向量检索；用 LLM 做结构化抽取，用 Playwright 做浏览器自动化采集。<br>
+  *Agent backends on the Claude Agent SDK, MCP tool servers, BM25 and vector search, LLM-based structured extraction, and browser automation with Playwright.*
+- :iphone: &nbsp;**业余 · After hours**<br>
+  Android 系统层（Kotlin 应用 + Rust 特权守护进程）、5G / Cat.1 蜂窝模组与嵌入式固件（C）、OpenWrt 与家庭网络。<br>
+  *Android internals (Kotlin apps with a Rust privileged daemon), 5G / Cat.1 cellular modems and embedded firmware in C, OpenWrt and home networking.*
 
 <h2 align="left" id="orz-tech">常用技术 · Favorite Tech</h2>
 
@@ -161,5 +182,6 @@
 
 <!-- links -->
 
+[orbit]: https://www.orbitfin.ai/ "Orbit Financial Technology Ltd"
 [blog]: https://blog.cloudorz.com "My Blog"
 [issues page]: https://github.com/1orz/1orz/issues "1orz/issues"
