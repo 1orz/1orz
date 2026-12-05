@@ -9,11 +9,13 @@ import re
 body = open('.preview/body.html', encoding='utf-8').read()
 css = "https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.1/github-markdown-{}.min.css"
 for theme, bg, border in (("light", "#ffffff", "#d1d9e0"), ("dark", "#0d1117", "#3d444d")):
+    # 接口输出会把 <img> 挪到 <picture> 外面（线上页面不会），所以取 dark <source> 之后的第一个 <img>
     def pick(m):
-        src = m.group(1) if theme == "dark" else None
-        img = m.group(2)
-        return re.sub(r'src="[^"]*"', f'src="{src}"', img, count=1) if src else img
-    html = re.sub(r'<picture>\s*<source media="\(prefers-color-scheme: dark\)" srcset="([^"]+)">\s*(<img[^>]*>)\s*</picture>', pick, body)
+        src, between, img = m.group(1), m.group(2), m.group(3)
+        if theme == "dark":
+            img = re.sub(r'src="[^"]*"', f'src="{src}"', img, count=1)
+        return between + img
+    html = re.sub(r'<source media="\(prefers-color-scheme: dark\)" srcset="([^"]+)">(.*?)(<img[^>]*>)', pick, body, flags=re.S)
     page = f"""<!doctype html><html><head><meta charset="utf-8"><base href="../">
 <title>1orz 主页预览（{theme}）</title>
 <link rel="stylesheet" href="{css.format(theme)}">

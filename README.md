@@ -1,5 +1,5 @@
-<h1 align="left" id="orz-title">:wave: 你好，我是 orz · Hello there! I'm orz</h1>
-<h3 align="left">我做平台 / 云原生 / 后端 / AI 应用方面的工程<br><sub>I do Platform / Cloud-Native / Backend / AI engineering things</sub></h3>
+<h1 align="left" id="orz-title">:wave: 你好，我是 1orz · Hello there! I'm 1orz</h1>
+<h3 align="left">我做基础架构 / 云原生 / 后端 / AI 应用方面的工程<br><sub>I do Infrastructure / Cloud-Native / Backend / AI engineering things</sub></h3>
 
 <p align="left">
   <a href="https://github.com/1orz/1orz"><img src="https://komarev.com/ghpvc/?username=1orz" alt="page views" /></a>
@@ -10,14 +10,23 @@
 
 <a href="#orz-title"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/overview-dark.svg"><img src="./img/overview-light.svg" alt="GitHub stats" align="right" /></picture></a>
 
-- :office: &nbsp;目前在 **[Orbit Financial Technology Ltd][orbit]** 担任开发工程师 · *Software Engineer at **[Orbit Financial Technology Ltd][orbit]***
-- :hammer_and_wrench: &nbsp;日常做 **平台工程** 与 **AI 应用后端** · *Day to day: **platform engineering** and **AI application backends***
-- :seedling: &nbsp;最近在折腾 **蜂窝模组**、**Android 系统层**和**嵌入式** · *Tinkering with cellular modems, Android internals & embedded*
-- :speech_balloon: &nbsp;喜欢聊 **K8s**、**云原生**和 **AI Agent** · *I like to talk about **K8s**, cloud native & AI agents*
-- :book: &nbsp;折腾笔记都在我的 **[博客][blog]** · *Notes on my **[blog]***
-- :mailbox: &nbsp;有问题欢迎在 **[Issues][issues page]** 里问我 · *Ask me anything on my **[issues page]***
-- :round_pushpin: &nbsp;中国 · 辽宁大连 · *Dalian, China*
-- :robot: &nbsp;有了 AI，基本啥都能干 · *With AI, I can build almost anything*
+- :office: &nbsp;目前在 **[Orbit Financial Technology Ltd][orbit]** 担任开发工程师
+- :hammer_and_wrench: &nbsp;日常做 **云原生基础架构** 与 **AI 应用后端**
+- :seedling: &nbsp;在折腾 **蜂窝模组**、**Android 系统层**和**嵌入式**
+- :speech_balloon: &nbsp;喜欢聊 **K8s**、**云原生**和 **AI Agent**
+- :book: &nbsp;折腾笔记都在我的 **[博客][blog]**
+- :mailbox: &nbsp;有问题欢迎在 **[Issues][issues page]** 里问我
+- :round_pushpin: &nbsp;中国 · 辽宁大连
+- :robot: &nbsp;有了 AI，基本啥都能干
+
+* :office: &nbsp;Software Engineer at **[Orbit Financial Technology Ltd][orbit]**
+* :hammer_and_wrench: &nbsp;Day to day: **cloud native infrastructure** and **AI application backends**
+* :seedling: &nbsp;Tinkering with **cellular modems**, **Android internals** and **embedded** systems
+* :speech_balloon: &nbsp;I like to talk about **K8s**, **cloud native** and **AI agents**
+* :book: &nbsp;Notes on my **[blog]**
+* :mailbox: &nbsp;Ask me anything on my **[issues page]**
+* :round_pushpin: &nbsp;Dalian, Liaoning, China
+* :robot: &nbsp;With AI, I can build almost anything
 
 <br clear="right">
 
@@ -25,7 +34,7 @@
 
 > 工作和业余时间里主要打交道的几类技术。<br>*The kinds of systems I spend most of my time on, at work and after hours.*
 
-- :cloud: &nbsp;**平台工程 · Platform engineering**<br>
+- :cloud: &nbsp;**云原生基础架构 · Cloud Native Infrastructure**<br>
   在 AWS 上用 EKS 运行 Kubernetes，Karpenter 管节点、KEDA 按队列和业务指标扩缩容；Jenkins / GitHub Actions 发布流水线与按分支的预览环境；Prometheus、Grafana、Alertmanager 监控告警；Terraform 管理基础设施与数据库权限。<br>
   *Kubernetes on AWS EKS with Karpenter and KEDA autoscaling, CI/CD with Jenkins and GitHub Actions plus per-branch preview environments, Prometheus / Grafana / Alertmanager for alerting, Terraform for infrastructure and database access.*
 - :closed_lock_with_key: &nbsp;**身份认证 · Identity**<br>
@@ -43,7 +52,7 @@
 
 <h2 align="left" id="orz-tech">常用技术 · Favorite Tech</h2>
 
-> 我喜欢用的语言、工具和平台。<br>*Tools, languages, and other things that I like to work with.*
+> 我喜欢用的语言、框架和工具。<br>*Tools, languages, and other things that I like to work with.*
 
 <table>
   <tr>
@@ -158,19 +167,19 @@
 <!-- START_SECTION:ascii_graph -->
 
 ```
-  869.0 ┤                                                                                   ╭
-  868.6 ┤                                                                                   │
-  868.2 ┤                                                                                  ╭╯
-  867.8 ┤                                                                                  │
-  867.3 ┤                                                                                  │
-  866.9 ┤                                                                           ╭──────╯
-  866.5 ┤                                                                          ╭╯
-  866.1 ┤                                                                      ╭───╯
-  865.7 ┤                                                                     ╭╯
-  865.2 ┤                                                                    ╭╯
-  864.8 ┤                                                                    │
-  864.4 ┤                                                                   ╭╯
-  864.0 ┼───────────────────────────────────────────────────────────────────╯
+  871.0 ┤                                                                                   ╭
+  870.4 ┤                                                                                   │
+  869.8 ┤                                                                                   │
+  869.2 ┤                                                                                   │
+  868.7 ┤                                                                                  ╭╯
+  868.1 ┤                                                                                 ╭╯
+  867.5 ┤                                                                                ╭╯
+  866.9 ┤                                                                         ╭──────╯
+  866.3 ┤                                                                       ╭─╯
+  865.8 ┤                                                                   ╭───╯
+  865.2 ┤                                                                  ╭╯
+  864.6 ┤                                                                  │
+  864.0 ┼──────────────────────────────────────────────────────────────────╯
         ┼───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┤
       -28d        -24d        -20d        -16d        -12d         -8d         -4d         now
 ```

@@ -198,27 +198,27 @@ def ascii_chart(series):
 def card(stats, theme, now):
     c = THEMES[theme]
     rows = [
-        ("star", "星标 Stars", f"{stats['stars']:,}"),
-        ("repo-forked", "派生 Forks", f"{stats['forks']:,}"),
-        ("git-pull-request", "拉取请求 Pull requests", f"{stats['prs']:,}"),
-        ("git-commit", "累计贡献 All-time contributions", f"{stats['total']:,}"),
-        ("calendar", f"{now.year} 年贡献 Contributions in {now.year}", f"{stats['this_year']:,}"),
-        ("repo", "公开仓库 Public repos (non-fork)", f"{stats['repos']:,}"),
+        ("star", "Stars", f"{stats['stars']:,}"),
+        ("repo-forked", "Forks", f"{stats['forks']:,}"),
+        ("git-pull-request", "Pull requests", f"{stats['prs']:,}"),
+        ("git-commit", "All-time contributions", f"{stats['total']:,}"),
+        ("calendar", f"Contributions in {now.year}", f"{stats['this_year']:,}"),
+        ("repo", "Public repos (non-fork)", f"{stats['repos']:,}"),
     ]
     width, top, gap = 440, 64, 26
     height = top + gap * len(rows) + 14
-    font = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',Helvetica,Arial,sans-serif"
+    font = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(stats["login"])} GitHub statistics">',
         f"<style>text{{font-family:{font}}}.t{{font-size:18px;font-weight:600;fill:{c['title']}}}.l{{font-size:14px;fill:{c['text']}}}.v{{font-size:14px;font-weight:600;fill:{c['text']}}}.u{{font-size:11px;fill:{c['muted']}}}</style>",
-        f'<text class="t" x="20" y="34">{html.escape(stats["login"])} 的 GitHub 统计 · Stats</text>',
+        f'<text class="t" x="20" y="34">{html.escape(stats["login"])}\'s GitHub Stats</text>',
     ]
     for i, (icon, label, value) in enumerate(rows):
         y = top + gap * i
         out.append(f'<svg x="20" y="{y - 12}" width="16" height="16" viewBox="0 0 16 16"><path fill="{c["icon"]}" d="{OCTICONS[icon]}"/></svg>')
         out.append(f'<text class="l" x="46" y="{y + 1}">{html.escape(label)}</text>')
         out.append(f'<text class="v" x="{width - 20}" y="{y + 1}" text-anchor="end">{value}</text>')
-    out.append(f'<text class="u" x="{width - 20}" y="{height - 6}" text-anchor="end">更新于 Updated {now.date().isoformat()}</text>')
+    out.append(f'<text class="u" x="{width - 20}" y="{height - 6}" text-anchor="end">Updated {now.date().isoformat()}</text>')
     out.append("</svg>")
     return "\n".join(out) + "\n"
 
