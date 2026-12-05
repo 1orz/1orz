@@ -19,6 +19,8 @@
 - :round_pushpin: &nbsp;中国 · 辽宁大连
 - :robot: &nbsp;有了 AI，基本啥都能干
 
+<br clear="right">
+
 * :office: &nbsp;Software Engineer at **[Orbit Financial Technology Ltd][orbit]**
 * :hammer_and_wrench: &nbsp;Day to day: **cloud native infrastructure** and **AI application backends**
 * :seedling: &nbsp;Tinkering with **cellular modems**, **Android internals** and **embedded** systems
